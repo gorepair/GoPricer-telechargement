@@ -1,0 +1,202 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>GoPricer : le prix de vente client, sur la fiche du fournisseur</title>
+<meta name="description" content="Extension Chrome, Edge et Safari pour réparateurs : prix de vente client TTC et marge nette calculés sur la fiche du fournisseur.">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Schibsted+Grotesk:wght@700&family=Instrument+Sans:wght@400;500&family=DM+Mono:wght@400;500&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+<a class="skip" href="#contenu">Aller au contenu</a>
+
+<header class="tete">
+  <p class="banniere"><span class="container">Version 1.6.3, pour Chrome, Edge et Safari.</span></p>
+  <nav class="barre" aria-label="Principal">
+    <div class="container barre__in">
+      <a class="marque" href="#">GoPricer</a>
+      <ul class="liens">
+        <li><a href="#fonctionnement">Comment ça marche</a></li>
+        <li><a href="#installer">Installer</a></li>
+      </ul>
+      <a class="btn btn--petit" href="#installer">Télécharger</a>
+    </div>
+  </nav>
+</header>
+
+<main id="contenu">
+
+  <section class="hero">
+    <div class="container hero__grille">
+      <div class="hero__texte">
+        <h1>Ton prix de vente, sans calculette.</h1>
+        <p class="lead">Sur la fiche du fournisseur : prix client TTC et marge nette.</p>
+        <div class="actions">
+          <a class="btn" href="https://github.com/gorepair/GoPricer-telechargement/releases/latest/download/GoPricer-Chrome-Edge.zip">Télécharger pour Chrome ou Edge</a>
+          <a class="btn btn--clair" href="https://github.com/gorepair/GoPricer-telechargement/releases/latest/download/GoPricer-Safari-Mac.zip">Pour Safari</a>
+        </div>
+        <p class="note">Gratuit, sur Windows et Mac.</p>
+      </div>
+      <div class="hero__visuel">
+        <div class="plateau plateau--menthe">
+          <figure class="capture capture--widget" data-slot="hero" data-kind="product" data-alt="Le widget GoPricer sur une fiche produit">
+            <img src="images/widget-fiche.png" width="700" height="980" alt="Le widget GoPricer : prix de vente client 119 € TTC, achat 42,90 € HT, marge nette 56,27 €" fetchpriority="high">
+          </figure>
+          <div class="etiquette" aria-hidden="true">
+            <span class="etiquette__ligne">Fiche exemple</span>
+            <span class="etiquette__ligne etiquette__fort">Écran OLED iPhone 13</span>
+            <span class="etiquette__ligne">Achat 42,90 € HT</span>
+            <span class="tampon">Vendu 119 € TTC</span>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <section class="pile" id="fonctionnement" aria-labelledby="pile-titre">
+    <div class="container pile__grille">
+      <div class="pile__fixe">
+        <h2 id="pile-titre">Une liste ? Vise le prix.</h2>
+        <p class="lead">Sur une fiche avec un seul prix, tout est automatique. Sur une liste, GoPricer attend ton choix.</p>
+        <a class="lien" href="#installer">Voir comment l’installer</a>
+      </div>
+      <ol class="pile__etapes">
+        <li class="etape">
+          <div class="plateau plateau--ble">
+            <figure class="capture capture--large" data-slot="liste" data-kind="product" data-alt="Un prix surligné en jaune dans une liste">
+              <img src="images/liste-surlignage.png" width="1568" height="523" alt="Une liste de produits : le prix 42,90 € surligné en jaune sous la souris" loading="lazy">
+            </figure>
+          </div>
+          <h3>Clique sur l’épingle, survole le prix.</h3>
+          <p>Le prix visé se surligne en jaune avant que tu cliques.</p>
+        </li>
+        <li class="etape">
+          <div class="plateau plateau--peche">
+            <figure class="capture capture--widget-petit" data-slot="epingle" data-kind="product" data-alt="Le widget annonce le prix visé">
+              <img src="images/widget-epingle.png" width="696" height="660" alt="Le widget indique : clic = choisir ce prix, 42,90 €" loading="lazy">
+            </figure>
+          </div>
+          <h3>Le widget annonce le montant.</h3>
+          <p>Un clic le retient. Échap annule, rien n’est cliqué sur le site.</p>
+        </li>
+        <li class="etape">
+          <div class="plateau plateau--ciel plateau--centre">
+            <figure class="capture capture--bulle" data-slot="bulle" data-kind="product" data-alt="Le widget réduit en bulle">
+              <img src="images/bulle.png" width="268" height="144" alt="La bulle GoPricer affichant 119 €" loading="lazy">
+            </figure>
+          </div>
+          <h3>Replie-le en bulle.</h3>
+          <p>La bulle garde le prix client. Un clic la rouvre, elle se déplace à la souris.</p>
+        </li>
+      </ol>
+    </div>
+  </section>
+
+  <section class="avant" aria-labelledby="avant-titre">
+    <div class="container">
+      <div class="entete">
+        <h2 id="avant-titre">Le même écran, deux comptoirs.</h2>
+        <p class="lead">Un écran acheté 42,90 € HT, avec 50 € de marge.</p>
+      </div>
+      <div class="avant__grille">
+        <div class="ticket ticket--gris">
+          <p class="ticket__titre">À la main</p>
+          <ol class="ticket__calc">
+            <li><span>Achat</span><span>42,90 € HT</span></li>
+            <li><span>Plus la marge</span><span>92,90 € HT</span></li>
+            <li><span>Fois 1,20</span><span>111,48 € TTC</span></li>
+            <li><span>Arrondir, vérifier la marge</span><span>…</span></li>
+          </ol>
+          <span class="tampon tampon--gris">À refaire à chaque pièce</span>
+        </div>
+        <div class="ticket">
+          <p class="ticket__titre">Avec GoPricer</p>
+          <ol class="ticket__calc">
+            <li><span>Achat lu sur la fiche</span><span>42,90 € HT</span></li>
+            <li><span>Arrondi en 9 au-dessus</span><span>119 € TTC</span></li>
+            <li><span>TVA nette à reverser</span><span>11,25 €</span></li>
+            <li class="ticket__total"><span>Marge nette</span><span>56,27 €</span></li>
+          </ol>
+          <span class="tampon">Affiché tout seul</span>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <section class="regles" aria-labelledby="regles-titre">
+    <div class="container regles__grille">
+      <div class="plateau plateau--lilas plateau--centre regles__visuel">
+        <figure class="capture capture--popup" data-slot="reglages" data-kind="product" data-alt="Le menu des réglages de GoPricer">
+          <img src="images/reglages.png" width="620" height="1000" alt="Le menu des réglages : site actif, calcul de la marge, tranches automatiques, boutons rapides" loading="lazy">
+        </figure>
+      </div>
+      <div class="regles__texte">
+        <h2 id="regles-titre">Tes règles, réglées une fois.</h2>
+        <dl class="rangs">
+          <div class="rang"><dt>La marge comme tu la comptes</dt><dd>En euros, en % de l’achat, en % du prix de vente ou en coefficient.</dd></div>
+          <div class="rang"><dt>Des tranches automatiques</dt><dd>Une marge différente pour une vitre à 10 € et un écran à 80 €.</dd></div>
+          <div class="rang"><dt>Un arrondi qui garde ta marge</dt><dd>19, 29, 39 € au-dessus : jamais sous la marge choisie.</dd></div>
+          <div class="rang"><dt>TVA normale ou sur marge</dt><dd>Pour les téléphones d’occasion, un clic change le calcul.</dd></div>
+        </dl>
+      </div>
+    </div>
+  </section>
+
+  <section class="installer" id="installer" aria-labelledby="installer-titre">
+    <div class="container">
+      <div class="entete entete--split">
+        <h2 id="installer-titre">Chrome, Edge ou Safari.</h2>
+        <p class="lead">Chaque fichier contient une notice pas à pas.</p>
+      </div>
+      <div class="tableau-cadre">
+        <table class="tableau">
+          <thead><tr><th scope="col">Navigateur</th><th scope="col">Système</th><th scope="col">Installation</th><th scope="col">Fichier</th></tr></thead>
+          <tbody>
+            <tr><th scope="row">Chrome</th><td>Windows ou Mac</td><td>Mode développeur, puis charger le dossier GoPricer.</td><td><a class="lien" href="https://github.com/gorepair/GoPricer-telechargement/releases/latest/download/GoPricer-Chrome-Edge.zip">GoPricer-Chrome-Edge.zip</a></td></tr>
+            <tr><th scope="row">Edge</th><td>Windows ou Mac</td><td>Même fichier, même méthode, depuis edge://extensions.</td><td><a class="lien" href="https://github.com/gorepair/GoPricer-telechargement/releases/latest/download/GoPricer-Chrome-Edge.zip">GoPricer-Chrome-Edge.zip</a></td></tr>
+            <tr><th scope="row">Safari</th><td>macOS 12 ou plus récent</td><td>Ouvrir l’app une fois, puis cocher GoPricer dans les réglages de Safari.</td><td><a class="lien" href="https://github.com/gorepair/GoPricer-telechargement/releases/latest/download/GoPricer-Safari-Mac.zip">GoPricer-Safari-Mac.zip</a></td></tr>
+          </tbody>
+        </table>
+      </div>
+      <p class="note">Ensuite, sur chaque site fournisseur : bouton €, puis « Activer sur ce site ».</p>
+    </div>
+  </section>
+
+  <section class="fin" aria-labelledby="fin-titre">
+    <div class="container fin__grille">
+      <div>
+        <h2 id="fin-titre">Prêt pour le comptoir.</h2>
+        <div class="actions">
+          <a class="btn" href="https://github.com/gorepair/GoPricer-telechargement/releases/latest/download/GoPricer-Chrome-et-Safari.zip">Tout télécharger</a>
+          <a class="lien lien--clair" href="https://github.com/gorepair/GoPricer-telechargement/releases">Toutes les versions</a>
+        </div>
+      </div>
+      <div class="plateau plateau--menthe plateau--centre fin__visuel">
+        <figure class="capture capture--bulle-grande" data-slot="fin" data-kind="product" data-alt="La bulle GoPricer">
+          <img src="images/bulle.png" width="268" height="144" alt="La bulle GoPricer affichant 119 €" loading="lazy">
+        </figure>
+      </div>
+    </div>
+  </section>
+
+</main>
+
+<footer class="pied">
+  <div class="container">
+    <p class="pied__marque">GoPricer</p>
+    <ul class="pied__liens">
+      <li><a href="https://github.com/gorepair/GoPricer-telechargement/releases">Versions et notes</a></li>
+      <li><a href="#installer">Installer</a></li>
+      <li><a href="#fonctionnement">Comment ça marche</a></li>
+    </ul>
+    <p class="pied__legal">Créé avec ❤️ par Noham. Les captures montrent une fiche d’exemple.</p>
+  </div>
+</footer>
+
+<script>window.hallmarkSlots = (m) => { for (const [k, v] of Object.entries(m)) { const s = document.querySelector(`[data-slot="${k}"]`); if (!s) continue; const im = new Image(); im.src = typeof v === 'string' ? v : v.src; im.alt = (typeof v === 'object' && v.alt) || s.dataset.alt || ''; s.querySelectorAll(':scope > img').forEach((o) => o.remove()); s.prepend(im); } };
+document.querySelectorAll('[data-slot] img').forEach((i) => { if (i.complete && !i.naturalWidth) i.remove(); else i.addEventListener('error', () => i.remove(), { once: true }); });</script>
+</body>
+</html>
