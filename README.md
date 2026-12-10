@@ -3,6 +3,8 @@
 **GoPricer** affiche, sur les sites de tes fournisseurs de pièces détachées, le
 **prix de vente client TTC** et la **marge nette**, directement à partir du prix d'achat HT.
 
+Page de présentation : https://gorepair.github.io/GoPricer-telechargement/
+
 Créé avec ❤️ par Noham.
 
 ## Télécharger
